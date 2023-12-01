@@ -38,6 +38,6 @@ do
     if [ ${HAL_TARGET} = "llvm-cpu" ]; then
         UNPACK_TARGET=${MLIR_SRC_NAME}_${HAL_TARGET}_rv32imf
     fi
-    echo -e "\e[1;32m## unpack the ${UNPACK_TARGET}.vmfb ##\e[0m"
+    echo -e "\e[1;34m## unpack the ${UNPACK_TARGET}.vmfb ##\e[0m"
     tools/unpack.sh ${UNPACK_TARGET}
 done
