@@ -16,7 +16,7 @@ set -e
 MLIR_SRC_NAME=simple_abs
 IREE_HAL_TARGETS=( \
 "cuda" \
-"llvm-cpu" \
+#"llvm-cpu" \
 "metal" \
 "metal-spirv" \
 "rocm" \

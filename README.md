@@ -36,6 +36,8 @@ To see a list of all available target backends, type:
 $ iree-compile --iree-hal-list-target-backends
 ```
 
+It also dumps the HAL executable code to new directory `<mlir_src_name>_<HAL_target>_hal-dump` 
+
 
 ### unpack.sh
 ```bash

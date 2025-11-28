@@ -1,4 +1,4 @@
-iree-pytorch.venv/
+.venv/
 activate.sh
 iree-help.txt
 
